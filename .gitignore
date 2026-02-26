@@ -1,0 +1,8 @@
+.venv/
+gensim_dtm/
+misc/
+pics/
+vectorizer_and_dtm/
+data/
+keyword_extraction.ipynb
+treetagger.py
